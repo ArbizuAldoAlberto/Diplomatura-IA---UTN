@@ -1,0 +1,30 @@
+# Entornos virtuales y Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Cachés de modelos y datasets pesados
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.weights
+datasets/
+data/raw/
+.cache/
+huggingface_cache/
+
+# Archivos locales del workspace que no pertenecen al repositorio
+No oficial/
+Clase 3 - Como funciona un IDE con IA (completo).pdf
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
